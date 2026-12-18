@@ -2,9 +2,9 @@
 name: Elton Freitas
 description: A scholar's home page set on his own night-blue lecture board, marked by hand in yellow.
 colors:
-  night-ground: "#0b0e18"
-  board-card: "#1c2336"
-  hairline: "#262e45"
+  night-ground: "#1c2336"
+  board-card: "#2e3854"
+  hairline: "#3e4a6c"
   chalk: "#f6f6f2"
   chalk-muted: "#c4cad9"
   marker-yellow: "#ffce3a"
@@ -133,18 +133,18 @@ The hand is the signature and it is rationed. On a screen there is at most one c
 A near-monochrome night palette with a single warm marker.
 
 ### Primary
-- **Marker Yellow** (marker-yellow): the only accent, about 13:1 on the ground. It appears as the hand-drawn circle and underline, the Caveat note, the outline of the CV pill (filled on hover), link underlines (at 55% opacity at rest, full on hover), link hover text, the 2px current-section bar in the header, the focus outline, text selection, the skip link, and the frame corner marks.
+- **Marker Yellow** (marker-yellow): the only accent, about 10.5:1 on the ground. It appears as the hand-drawn circle and underline, the Caveat note, the outline of the CV pill (filled on hover), link underlines (at 55% opacity at rest, full on hover), link hover text, the 2px current-section bar in the header, the focus outline, text selection, the skip link, and the frame corner marks.
 
 ### Neutral
 - **Night Ground** (night-ground): the page, the header (at 94% opacity) and the favicon tile. Also `theme-color`.
 - **Board Card** (board-card): the only raised tone, used for project cards.
 - **Hairline** (hairline): 1px rules between bibliography and award rows, under the header and opening, above the footer, and the language-switch divider.
 - **Chalk** (chalk): headings, body text, link text, numbers, the author's own name in author lists.
-- **Chalk Muted** (chalk-muted): about 11.6:1 on the ground. All metadata: positions, years, journal lines, citation counts, figure captions, metric labels, axis definition terms, addresses, footer, inactive nav links.
+- **Chalk Muted** (chalk-muted): about 9.5:1 on the ground. All metadata: positions, years, journal lines, citation counts, figure captions, metric labels, axis definition terms, addresses, footer, inactive nav links.
 - **Figure Paper** (figure-paper): white panel behind light-ground research figures only, so the figure keeps its own ground.
 
 ### Print
-- **Print Ink Muted** (print-ink-muted), **Print Rule** (print-rule), **Print Ochre** (print-ochre): the paper variant. In `@media print` the site remaps its own tokens (ground and card to white, text to night-ground ink, chalk-muted to print-ink-muted, hairline to print-rule, marker-yellow to print-ochre so strokes and marks stay legible on white). The printed CV uses the same ink pair and keeps true marker-yellow only as the 2.2pt rule under each section heading.
+- **Print Ink Muted** (print-ink-muted), **Print Rule** (print-rule), **Print Ochre** (print-ochre): the paper variant. In `@media print` the site remaps its own tokens (ground and card to white, text to the print ink #0b0e18, chalk-muted to print-ink-muted, hairline to print-rule, marker-yellow to print-ochre so strokes and marks stay legible on white). The printed CV uses the same ink pair and keeps true marker-yellow only as the 2.2pt rule under each section heading.
 
 ### Named Rules
 **The One Marker Rule.** Yellow is ink, not paint. It marks (strokes, note, corner marks, link underlines, the current-section bar), signals interaction (hover, focus, selection, the CV pill) and nothing else. It never fills a surface at rest and never colours metadata: years, journals, citation counts, labels and captions stay chalk-muted.

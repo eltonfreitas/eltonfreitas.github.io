@@ -32,7 +32,7 @@ Economic complexity applied to Brazilian regions and industries, built from admi
 - Education: PhD Economics, CEDEPLAR/UFMG (2019), UFMG Best Thesis award 2020; MSc Economics, CEDEPLAR/UFMG (2012); BSc Economics, UFC (2008), Magna Cum Laude.
 - Teaches Regional Economics and Industrial Economics.
 - Contact email for the site: elton.freitas@academico.ufs.br.
-- Profiles: Google Scholar 5jq6W3AAAAAJ, Lattes 7115134234408070, ORCID 0000-0001-8887-4471, LinkedIn eltonfreitas7, GitHub eltonfreitas.
+- Profiles: Google Scholar 5jq6W3AAAAAJ, Lattes 7115134234408070, ORCID 0000-0001-8887-4471, LinkedIn eltonefreitas, GitHub eltonfreitas.
 
 ## Capabilities and Constraints
 
@@ -45,7 +45,7 @@ Economic complexity applied to Brazilian regions and industries, built from admi
 
 ## Brand Commitments
 
-- The owner asked for his own visual style on the site: the style he uses on social media (skill estilo-redes-elton). Ground #0B0E18, main text #F6F6F2, secondary #C4CAD9, one accent yellow #FFCE3A, card #1C2336; Inter (Display Black for titles and numbers, SemiBold and Regular for text) and Caveat Bold only for short handwritten notes; the hand-drawn stroke (one circle around the main number, an underline on a key phrase, a short yellow note at -2 degrees) used sparingly; photos framed with rounded corners and yellow corner marks, natural colour. It is a working style, not a brand: no logo, monogram or seal.
+- The owner asked for his own visual style on the site: the style he uses on social media (skill estilo-redes-elton). Ground #1C2336, main text #F6F6F2, secondary #C4CAD9, one accent yellow #FFCE3A, card #2E3854; Inter (Display Black for titles and numbers, SemiBold and Regular for text) and Caveat Bold only for short handwritten notes; the hand-drawn stroke (one circle around the main number, an underline on a key phrase, a short yellow note at -2 degrees) used sparingly; photos framed with rounded corners and yellow corner marks, natural colour. It is a working style, not a brand: no logo, monogram or seal.
 - He first chose a sober academic register (AcademicPages lineage, violeta-haas.github.io, cesarhidalgo.com) and found the result too plain; the content structure stays academic, the look is his.
 - Research areas follow his Academic Development Plan 2026-2030: identity "Economics of Productive Transformation and Regional Development", four axes matching Projects 0, A, B and C.
 - Professional portrait by Loïc Bourniquel (credit the photographer).
