@@ -3,8 +3,9 @@
 Google Scholar has no official API. This script reads the public profile page,
 parses the citation table and the per-paper counts, and writes them to
 data/metrics.json. If the page cannot be read or parsed (Scholar sometimes
-blocks automated requests), the script exits without touching the file, so the
-site keeps showing the last good values.
+blocks automated requests), the script leaves the file alone, so the site keeps
+showing the last good values, and exits with an error, so the GitHub Actions run
+is marked as failed instead of passing in silence.
 
 Run locally:  python3 scripts/update_scholar.py
 """
@@ -13,6 +14,7 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -91,8 +93,12 @@ def main() -> int:
     try:
         data = parse(fetch())
     except Exception as exc:  # network error, block page, or layout change
-        print(f"Scholar not updated, keeping previous values: {exc}", file=sys.stderr)
-        return 0
+        message = f"Scholar not updated, keeping previous values: {exc}"
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::error title=Google Scholar::{message}")  # shown on the run page
+        else:
+            print(message, file=sys.stderr)
+        return 1
 
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     unchanged = {k: v for k, v in data.items() if k != "updated"} == {

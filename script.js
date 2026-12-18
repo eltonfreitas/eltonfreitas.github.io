@@ -1,5 +1,5 @@
 // Elton Freitas, personal site.
-// 1. Fill Google Scholar numbers from data/metrics.json (updated weekly by a GitHub Action).
+// 1. Fill Google Scholar numbers from data/metrics.json (updated by a scheduled GitHub Action).
 //    The HTML already carries the last known values, so nothing breaks if this fails.
 // 2. Draw the hand-drawn yellow strokes once, when they come into view.
 // 3. Keep the section anchor when switching language.
