@@ -49,6 +49,8 @@ h2 {
   break-after: avoid;
 }
 
+.new-page { break-before: page; }
+
 p { margin: 0 0 2mm; }
 .summary { font-size: 9.4pt; }
 
